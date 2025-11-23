@@ -75,7 +75,8 @@ ul li a:hover .stiloscolor {
   background-color: #333;
   gap: 100px;
   border-color: #d3d3d3;
-  border: 30px;
+  border: 40px;
+  
 }
 
 .productCard {
@@ -218,3 +219,5 @@ h1{
   align-items: center;
   margin: 20px 0; 
 }
+
+

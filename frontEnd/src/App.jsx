@@ -73,11 +73,11 @@ function App() {
             <div className={styles.container}>
               <nav>
                 <img
-                  src={`http://localhost:8000/storage/images/Designer.jpeg`}
+                  src={`http://localhost:8000/storage/images/Logo.png`}
                   style={{
-                    width: "200px",
+                    width: "100px",
                     height: "auto",
-                    borderRadius: "200px",
+                    borderRadius: "90px",
                   }}
                   alt="No ha cargado el logo"
                   className="logo"
